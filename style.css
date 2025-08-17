@@ -1,0 +1,302 @@
+ body {
+
+      background: linear-gradient(90deg, #0d7aac, #34c5e2);
+      overflow: hidden;
+
+    }
+
+
+    h1 {
+      color: rgb(0, 255, 204);
+      position: absolute;
+      left: 32%;
+      font-size: 50px;
+      z-index: -1;
+
+    }
+
+    .hand1 {
+      position: absolute;
+      font-size: 360px;
+      top: 10%;
+      transform: rotate(314deg);
+      left: -258px;
+    }
+
+    .hand2 {
+      position: absolute;
+      font-size: 360px;
+      top: 10%;
+      transform: rotate(496deg);
+      left: 85%;
+    }
+
+    .grip1 {
+      position: absolute;
+      font-size: 238px;
+      top: 22%;
+      transform: rotate(450deg);
+      left: 14%;
+      display: block;
+    }
+
+    .grip2 {
+      position: absolute;
+      font-size: 235px;
+      top: 20%;
+      transform: rotate(630deg);
+      left: 71%;
+      display: block;
+    }
+
+    .name {
+      position: absolute;
+      height: 47px;
+      width: 370px;
+      border-radius: 5px;
+      left: 2%;
+      top: 17%;
+      border: none;
+      z-index: 1;
+      background: none;
+      font-size: 51px;
+      font-family: serif;
+
+    }
+
+    .name2 {
+      position: absolute;
+      height: 47px;
+      width: 370px;
+      border-radius: 5px;
+      left: 81%;
+      top: 17%;
+      border: none;
+      z-index: 1;
+      background: none;
+      font-size: 51px;
+      font-family: serif;
+
+    }
+
+
+    .instructions-button {
+      cursor: pointer;
+      border-radius: 5px;
+      font-size: x-large;
+    }
+
+    .instructions {
+      position: absolute;
+      background-color: #f0f0f0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      display: none;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      border-radius: 5px;
+      display: block;
+      pointer-events: all;
+    }
+
+
+
+
+    .useroptions {
+      position: absolute;
+      display: flex;
+      flex-direction: row;
+      font-size: 80px;
+      top: 65%;
+      cursor: pointer;
+    }
+
+    .pcoptions {
+      position: absolute;
+      display: flex;
+      flex-direction: row;
+      font-size: 80px;
+      top: 65%;
+      left: 75%;
+      pointer-events: all;
+    }
+
+
+
+    .useroption1,
+    .useroption2,
+    .useroption3 {
+      background-color: #fff;
+      border-radius: 100px;
+      padding: 4px;
+      margin: 10px;
+      transition: background 0.5s;
+      cursor: pointer;
+
+    }
+
+
+
+    .pcoptions {
+      pointer-events: all;
+      cursor: pointer;
+    }
+
+    .pcoption1,
+    .pcoption2,
+    .pcoption3 {
+      background-color: #fff;
+      border-radius: 100px;
+      padding: 4px;
+      margin: 10px;
+      transition: background 0.5s;
+    }
+
+
+
+
+    .pcoption:hover {
+      background: #ee9b78;
+    }
+
+
+
+    .useraction1 {
+
+
+      position: absolute;
+      font-size: 269px;
+      top: 17%;
+      transform: rotate(360deg);
+      left: 170px;
+      display: none;
+    }
+
+    .useraction2 {
+
+
+      position: absolute;
+      font-size: 269px;
+      top: 22%;
+      transform: rotate(449deg);
+      left: 217px;
+      display: none;
+    }
+
+    .useraction3 {
+
+
+      position: absolute;
+      font-size: 269px;
+      top: 21%;
+      transform: rotate(449deg) scaleX(-1);
+      left: 220px;
+      display: none;
+    }
+
+    .useractions {
+      display: block;
+    }
+
+    .pcaction1 {
+      position: absolute;
+      font-size: 269px;
+      top: 18%;
+      transform: rotate(720deg);
+      left: 66%;
+      display: none;
+    }
+
+    .pcaction2 {
+      position: absolute;
+      font-size: 269px;
+      top: 15%;
+      transform: rotate(630deg);
+      left: 67%;
+      display: none;
+
+    }
+
+    .pcaction3 {
+      position: absolute;
+      font-size: 269px;
+      top: 20%;
+      transform: rotate(630deg);
+      left: 69%;
+      display: none;
+
+    }
+
+    .message {
+      position: absolute;
+      top: 76%;
+      left: 37%;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      font-size: 35px;
+      color: #da1b60;
+      display: none;
+      font-weight: bolder;
+    }
+
+
+    #game-screen {
+      display: none;
+    }
+
+    #countdown-screen {
+      display: none;
+      font-size: 8rem;
+      font-weight: bolder;
+      color: #da1b60;
+      position: absolute;
+      top: 61%;
+      left: 47%;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+    }
+
+    .playgame {
+      position: absolute;
+      left: 45%;
+      top: 40%;
+      height: 40px;
+      width: 120px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.5);
+      transition: background-color 0.4s;
+      display: block;
+    }
+
+    .playgame:hover {
+      background-color: rgb(116, 241, 141);
+    }
+
+    .choose {
+      position: absolute;
+      left: 45%;
+      top: 40%;
+      height: 40px;
+      width: 120px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.5);
+      transition: background-color 0.4s;
+      display: none;
+    }
+
+    .playgame:hover {
+      background-color: rgb(116, 241, 141);
+    }
+
+
+
+    .hidden {
+      display: none;
+    }
+
+
+    .disabled:hover {
+      background-color: #95a5a6;
+
+    }

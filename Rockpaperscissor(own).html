@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Rock Paper scissor game</title>
+</head>
+
+<body>
+
+  <button class="playgame" id="playgame">PLAY GAME</button>
+  <div id="countdown-screen">3</div>
+  <div id="game-screen">
+    <div class="name"> USER </div>
+    <div class="instructions-container">
+      <button class="instructions-button"> Click for instructions</button>
+      <div class="instructions">
+        <i>INSTRUCTIONS : A simple game between user and computer .When u will click on <i>CHOOSE button</i> coundtdown
+          will start i-e 3,2,1. <br>During countdown You must have choose one options.</i>
+
+      </div>
+      <h1><i>ROCK PAPER SCISSORS </i></h1>
+    </div>
+    <div class="name2"> COMPUTER </div>
+    <div id="hands">
+      <div class="hand1">🪓 </div>
+      <div class="grip1">✊</div>
+      <button class="choose">CHOOSE</button>
+      <div class="hand2">🪓</div>
+      <div class="grip2">✊</div>
+      <div class="useroptions">
+        <div class="useroption1">🤜</div>
+        <div class="useroption2">✋</div>
+        <div class="useroption3">✌</div>
+      </div>
+
+      <div class="pcoptions">
+        <div class="pcoption1">🤛</div>
+        <div class="pcoption2">✋</div>
+        <div class="pcoption3">✌</div>
+      </div>
+
+      <actions>
+        <div class="useractions">
+          <div class="useraction1">🤜</div>
+          <div class="useraction2">✋</div>
+          <div class="useraction3">✌</div>
+        </div>
+
+
+
+        <div class="pcactions">
+          <div class="pcaction1">🤛</div>
+          <div class="pcaction2">✋</div>
+          <div class="pcaction3">✌</div>
+
+
+          <p class="message"> Choose your move!</p>
+
+          <p class="disabled"></p>
+
+          <div id="countdown-screen" class="hidden">
+            <div id="countdown">3</div>
+            <p></p>
+          </div>
+        </div>
+
+      </actions>
+
+    </div>
+  </div>
+
+
+
+
+
+  <script src="main.js"></script>
+
+</body>
+
+</html>
